@@ -3,10 +3,13 @@ services:
     container_name: windows
     image: ghcr.io/dockur/windows
     environment:
-      RAM_SIZE: "half"
-      DISK_SIZE: "max"
-      CPU_CORES: "max"
-      DISK_MINIMUM: "1G"
+    LANGUAGE: "Spanish"
+    REGION: "es-MX"
+    KEYBOARD: "es-MX"
+    RAM_SIZE: "half"
+    DISK_SIZE: "max"
+    CPU_CORES: "max"
+    DISK_MINIMUM: "1G"
     devices:
       - /dev/kvm
       - /dev/net/tun
